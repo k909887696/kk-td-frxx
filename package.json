@@ -1,0 +1,21 @@
+{
+  "name": "fanren-xiuxian-td",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/three": "^0.164.1",
+    "typescript": "^5.4.5",
+    "vite": "^4.5.5",
+    "vitest": "^0.34.6"
+  },
+  "dependencies": {
+    "three": "^0.164.1"
+  }
+}
